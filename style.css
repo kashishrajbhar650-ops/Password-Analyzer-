@@ -1,0 +1,353 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080d18;
+    color: #e9f0ff;
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+}
+
+.background-glow {
+    position: fixed;
+    width: 450px;
+    height: 450px;
+    background: #1766ff;
+    filter: blur(180px);
+    opacity: .12;
+    top: 15%;
+    left: 35%;
+    z-index: -1;
+}
+
+header {
+    height: 75px;
+    padding: 0 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #1b2940;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.logo span, .hero h1 span {
+    color: #438bff;
+}
+
+.status {
+    font-size: 11px;
+    color: #9db3d2;
+    letter-spacing: 1px;
+}
+
+.live-dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    background: #27df91;
+    border-radius: 50%;
+    margin-right: 7px;
+    box-shadow: 0 0 10px #27df91;
+}
+
+.container {
+    width: 90%;
+    max-width: 850px;
+    margin: auto;
+}
+
+.hero {
+    text-align: center;
+    padding: 55px 10px 35px;
+}
+
+.tag {
+    color: #61a0ff;
+    font-size: 10px;
+    letter-spacing: 3px;
+    font-weight: 700;
+    margin-bottom: 17px;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 6vw, 48px);
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #8b9bb5;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.analyzer {
+    background: #101a2b;
+    border: 1px solid #24344e;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 25px 80px #0005;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.section-heading h2 {
+    font-size: 19px;
+}
+
+.badge {
+    color: #53a0ff;
+    background: #172d4c;
+    padding: 7px 12px;
+    font-size: 10px;
+    border-radius: 5px;
+}
+
+label {
+    font-size: 11px;
+    color: #91a4c1;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.password-box {
+    display: flex;
+    margin-top: 12px;
+    background: #091321;
+    border: 1px solid #344661;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.password-box:focus-within {
+    border-color: #438bff;
+    box-shadow: 0 0 0 3px #438bff18;
+}
+
+.password-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 17px;
+    background: transparent;
+    color: white;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+.password-box button {
+    padding: 0 20px;
+    background: #192b44;
+    color: #75adff;
+    border: none;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.strength-header, .score-row {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 28px;
+    font-size: 13px;
+}
+
+.strength-header strong {
+    color: #899bb6;
+}
+
+.meter {
+    background: #26354b;
+    height: 8px;
+    margin-top: 13px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#meterFill {
+    width: 0%;
+    height: 100%;
+    border-radius: 20px;
+    transition: width .4s ease, background .4s ease;
+}
+
+.score-row {
+    color: #8fa2bd;
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+.score-row strong {
+    color: #fff;
+}
+
+.metrics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: 27px;
+}
+
+.metric {
+    padding: 17px 12px;
+    background: #0b1626;
+    border: 1px solid #23344d;
+    border-radius: 9px;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.metric-icon {
+    color: #519bff;
+    font-size: 21px;
+}
+
+.metric small {
+    font-size: 9px;
+    color: #8296b4;
+    letter-spacing: .6px;
+}
+
+.metric strong {
+    font-size: 17px;
+}
+
+.analysis-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.panel, .recommendations {
+    padding: 20px;
+    background: #0b1626;
+    border: 1px solid #24344d;
+    border-radius: 9px;
+}
+
+.panel h3, .recommendations h3 {
+    font-size: 13px;
+    margin-bottom: 19px;
+}
+
+.check {
+    font-size: 11px;
+    color: #8192ab;
+    margin: 15px 0;
+}
+
+.check span {
+    margin-right: 8px;
+}
+
+.check.valid {
+    color: #35dc9a;
+}
+
+.check.valid span {
+    color: #35dc9a;
+}
+
+.vulnerabilities p, #suggestions p {
+    font-size: 11px;
+    color: #91a2ba;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+.issue {
+    color: #ff8585 !important;
+}
+
+.good {
+    color: #48dda0 !important;
+}
+
+.recommendations {
+    margin-top: 18px;
+}
+
+.privacy {
+    display: flex;
+    gap: 13px;
+    align-items: center;
+    background: #102a2a;
+    border: 1px solid #20534c;
+    border-radius: 8px;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+.privacy strong {
+    color: #55dfa6;
+    font-size: 12px;
+}
+
+.privacy p {
+    color: #8da9a9;
+    font-size: 10px;
+    margin-top: 5px;
+    line-height: 1.6;
+}
+
+footer {
+    text-align: center;
+    color: #63738d;
+    font-size: 9px;
+    letter-spacing: 1px;
+    line-height: 2;
+    padding: 35px 0;
+}
+
+@media(max-width: 600px) {
+    header {
+        padding: 0 5%;
+    }
+
+    .container {
+        width: 94%;
+    }
+
+    .analyzer {
+        padding: 19px;
+    }
+
+    .analysis-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .metrics {
+        gap: 7px;
+    }
+
+    .metric {
+        padding: 12px 8px;
+    }
+
+    .metric small {
+        font-size: 8px;
+    }
+
+    .metric strong {
+        font-size: 14px;
+    }
+
+    .hero {
+        padding-top: 40px;
+    }
+}

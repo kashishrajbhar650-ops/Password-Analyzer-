@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SECUREPASS | Password Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background-glow"></div>
+
+<header>
+    <div class="logo">SECURE<span>PASS</span></div>
+    <div class="status">
+        <span class="live-dot"></span> SYSTEM SECURE
+    </div>
+</header>
+
+<main class="container">
+
+    <section class="hero">
+        <div class="tag">CYBER SECURITY TOOLKIT</div>
+        <h1>Password <span>Analyzer</span></h1>
+        <p>Evaluate password security, detect vulnerabilities
+        and improve your digital protection.</p>
+    </section>
+
+    <section class="analyzer">
+
+        <div class="section-heading">
+            <h2>Security Analysis</h2>
+            <span class="badge">LIVE SCANNER</span>
+        </div>
+
+        <label for="password">ENTER YOUR PASSWORD</label>
+
+        <div class="password-box">
+            <input type="password" id="password"
+                placeholder="Enter password to analyze..."
+                autocomplete="off"
+                spellcheck="false">
+
+            <button id="toggleBtn" type="button">SHOW</button>
+        </div>
+
+        <div class="strength-header">
+            <span>Password Strength</span>
+            <strong id="strength">Not Analyzed</strong>
+        </div>
+
+        <div class="meter">
+            <div id="meterFill"></div>
+        </div>
+
+        <div class="score-row">
+            <span>Security Score</span>
+            <strong id="score">0 / 100</strong>
+        </div>
+
+        <div class="metrics">
+
+            <div class="metric">
+                <span class="metric-icon">⌁</span>
+                <small>PASSWORD LENGTH</small>
+                <strong id="length">0</strong>
+            </div>
+
+            <div class="metric">
+                <span class="metric-icon">◈</span>
+                <small>ENTROPY</small>
+                <strong id="entropy">0 bits</strong>
+            </div>
+
+            <div class="metric">
+                <span class="metric-icon">◉</span>
+                <small>CHARACTER TYPES</small>
+                <strong id="types">0 / 4</strong>
+            </div>
+
+        </div>
+
+        <div class="analysis-grid">
+
+            <div class="panel">
+                <h3>Character Analysis</h3>
+
+                <div class="check" id="upper">
+                    <span>○</span> Uppercase letters (A-Z)
+                </div>
+
+                <div class="check" id="lower">
+                    <span>○</span> Lowercase letters (a-z)
+                </div>
+
+                <div class="check" id="number">
+                    <span>○</span> Numbers (0-9)
+                </div>
+
+                <div class="check" id="special">
+                    <span>○</span> Special characters
+                </div>
+
+                <div class="check" id="long">
+                    <span>○</span> At least 12 characters
+                </div>
+            </div>
+
+            <div class="panel">
+                <h3>Security Vulnerabilities</h3>
+
+                <div id="vulnerabilities" class="vulnerabilities">
+                    <p>Enter a password to start scanning.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="recommendations">
+            <h3>Security Recommendations</h3>
+            <div id="suggestions">
+                <p>Recommendations will appear here.</p>
+            </div>
+        </div>
+
+        <div class="privacy">
+            <span>🔒</span>
+            <div>
+                <strong>Your privacy is protected</strong>
+                <p>Password analysis is performed locally.
+                Your password is not transmitted or stored.</p>
+            </div>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>SECUREPASS © 2026 | CYBER SECURITY PROJECT</p>
+        <p>ADVANCED PASSWORD SECURITY ANALYSIS</p>
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
